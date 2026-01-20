@@ -1,0 +1,18 @@
+# 基础数据处理
+numpy>=1.23.5          # 数值计算核心
+pandas>=1.5.3          # 处理CSV/TXT信号文件
+scikit-learn>=1.2.2     # 数据集划分、分类指标
+
+# 时频分析与可视化
+matplotlib>=3.7.1      # 绘制信号、图像、曲线
+pywt>=1.4.1            # 连续小波变换（CWT）核心
+seaborn>=0.12.2        # 混淆矩阵热力图
+tqdm>=4.65.0           # 进度条显示
+Pillow>=9.4.0          # 图像读取与转换
+
+# 深度学习框架（CPU/GPU通用，GPU需额外装CUDA）
+torch>=2.0.0           # PyTorch核心（建议2.0.0+，兼容torchvision）
+torchvision>=0.15.1    # 图像预处理、数据集加载（与torch版本匹配）
+
+# 模型可视化（可选，仅用于绘制模型结构）
+torchview>=0.2.6       # 生成CNN模型结构图
